@@ -46,4 +46,14 @@ Keeps decisions as files in the repo. Accepted ones are frozen, so changing your
 record that supersedes the old one, and the reasoning stays as it was rather than as you later
 wished it had been.
 
+## writing-adrs
+
+Writes an ADR for an organisation's decision process that someone who wasn't in the conversation
+can read once and approve: context from nothing, options with pros and cons, the work described in
+plain words rather than ticket numbers. Installed separately:
+
+```
+/plugin install adr-writing@claude-skills
+```
+
 <sub>Demos are staged, not recordings.</sub>
