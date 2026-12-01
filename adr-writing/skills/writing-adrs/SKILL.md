@@ -38,6 +38,10 @@ Most good ADRs come out like this. Use the organisation's heading names where th
 - Describe the work, not its ticket. "Making their company's sign-in ask for a password needs Cognito's paid tier" says something; "fixed by PROJ-412" doesn't. A link in a header field is fine; a ticket number standing in for a noun in a sentence is not.
 - No code names in prose. Say "the time they last actually signed in", not `auth_time`; "the console", not the class that enforces it.
 - Don't cite what you're deciding. In an ADR that chooses which standard to follow, don't quote that standard's section numbers as the reason a problem exists. The problem is what happens today; the standard is an option.
+- Plain words, not avoided words. Name the proper term once with a plain explanation ("their company's identity provider (IdP), such as Microsoft Entra"), then use the term. Swapping every technical word for a paraphrase reads as dodging, and an architect ends up guessing what you mean.
+- Every number from a standard gets its section reference, and every claim like "the level most systems use" gets a source or goes.
+- Don't say something works in one section and that it's "still to check" in another. Say it once, with the check.
+- If it's already built, say so and say why approval still matters (nothing is released until it's approved, and what changing it would cost).
 - Concrete over abstract. "Sign in at 9am, asked to sign in again at 9pm" beats "absolute session lifetime of 12 hours".
 - Short, plain sentences. If a sentence needs a second read, split it.
 - One decision. If you find yourself writing "Decision 1" and "Decision 2", either the second follows from the first (put it in the Decision table) or it's another ADR.
