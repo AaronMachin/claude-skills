@@ -11,7 +11,9 @@ So the job is not to record everything you know. It's to give a stranger enough 
 
 ## Before you write
 
-Read two or three ADRs the organisation has already approved, in the same space or project, and copy their shape and length. Their headings, their header fields (status, tier, approver and so on) and how long they run are the local standard. Don't bring your own template if it differs.
+Read two or three ADRs the organisation has already approved, in the same space or project, and copy their headings and length. Don't bring your own template if it differs.
+
+If the decision is tracked as a ticket (status, tier, approver, dates), the details page doesn't repeat any of that, even if older pages do. Two copies drift, and the ticket is the one people update. The page carries only what the ticket can't: the context, options and reasoning, plus a one-line list of related pages.
 
 Find out where the need actually comes from. If you can't name who is asking, or what happens if nobody decides, say that plainly ("we expect customers to ask; nobody has yet") rather than inventing a driver.
 
@@ -35,7 +37,7 @@ Most good ADRs come out like this. Use the organisation's heading names where th
 
 ## Writing it
 
-- Describe the work, not its ticket. "Making their company's sign-in ask for a password needs our identity service's paid tier" says something; "fixed by PROJ-412" doesn't. A link in a header field is fine; a ticket number standing in for a noun in a sentence is not.
+- Describe the work, not its ticket. "Making their company's sign-in ask for a password needs our identity service's paid tier" says something; "fixed by PROJ-412" doesn't. A link is fine; a ticket number standing in for a noun in a sentence is not.
 - No code names in prose. Say "the time they last actually signed in", not `auth_time`; "the console", not the class that enforces it.
 - Don't cite what you're deciding. In an ADR that chooses which standard to follow, don't quote that standard's section numbers as the reason a problem exists. The problem is what happens today; the standard is an option.
 - Plain words, not avoided words. Name the proper term once with a plain explanation ("their company's identity provider (IdP), such as Microsoft Entra"), then use the term. Swapping every technical word for a paraphrase reads as dodging, and an architect ends up guessing what you mean.
